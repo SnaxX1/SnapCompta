@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+venv/
+__pycache__/
+*.pyc
+
+# Environment Variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Database
+*.db
+backend/*.db
+
+# Build
+.next/
+out/
+build/
+dist/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Uploads and Scratch
+backend/uploads/
+backend/scratch/
+backend/test_*.xlsx
+backend/clear_data.py
+backend/seed_history.py
